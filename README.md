@@ -8,7 +8,7 @@ The paper proves that for every integer N ≥ 1, at least ⌊N / 2^2^2^94⌋ odd
 
 ## Contents
 
-- `anc/hybrid/` and `anc/levers/`: the scripts distributed as arXiv ancillary files with the paper, in the same layout.
+- `anc/hybrid/` and `anc/levers/`: the scripts that accompany the paper, in the same layout as its source ([collatz-density-paper](https://github.com/anotb/collatz-density-paper)).
   - `verify.py`, `rational_budget.py`: the fixed-binary-time budget at the hybrid conductor q = 410709819408663962432901207164 and the seed at a = 93 (output: `verify_out.txt`).
   - `verify_korobov.py`: the Korobov-conditional exponent 75 (output: `verify_korobov_out.txt`).
   - `base_certificate.py`: replays the rational base certificate from the level 1 to 26 block-sum tables (output: `base_out.txt`).
