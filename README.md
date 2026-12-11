@@ -1,5 +1,7 @@
 # Level-26 Fourier certificate for the Collatz densities 1/2^2^2^72 and 1/2^2^2^94
 
+Part of [collatz-density](https://github.com/anotb/collatz-density), which collects the paper, its verification scripts and all the Lean packages for these bounds.
+
 This repository holds the computational certificate behind the stopped Fourier estimate in
 
 > Rahil Banthia, *An improved explicit positive-density theorem for the Collatz problem* (2026).
