@@ -1,16 +1,16 @@
-# Level-26 Fourier certificate for the Collatz density 1/2^2^2^94
+# Level-26 Fourier certificate for the Collatz densities 1/2^2^2^72 and 1/2^2^2^94
 
 This repository holds the computational certificate behind the stopped Fourier estimate in
 
 > Rahil Banthia, *An improved explicit positive-density theorem for the Collatz problem* (2026).
 
-The paper proves that for every integer N ≥ 1, at least ⌊N / 2^2^2^94⌋ odd positive integers n < N reach 1 within ⌊10.46 log n⌋ ordinary Collatz steps and within ⌊3.4881 log n⌋ Syracuse steps. Its Section 3 closes the base case of Lau's bootstrap Fourier induction with certified computations through level 26. This repository contains those computations and the scripts that check them.
+The paper proves that for every integer N ≥ 1, at least ⌊N / 2^2^2^72⌋ odd positive integers n < N reach 1 within ⌊10.46 log n⌋ ordinary Collatz steps and within ⌊3.4881 log n⌋ Syracuse steps (and ⌊N / 2^2^2^94⌋ with an elementary seed). Both bounds use the hybrid chain. Its Section 3 closes the base case of Lau's bootstrap Fourier induction with certified computations through level 26. This repository contains those computations and the scripts that check them.
 
 ## Contents
 
 - `anc/hybrid/` and `anc/levers/`: the scripts that accompany the paper, in the same layout as its source ([collatz-density-paper](https://github.com/anotb/collatz-density-paper)).
   - `verify.py`, `rational_budget.py`: the fixed-binary-time budget at the hybrid conductor q = 410709819408663962432901207164 and the seed at a = 93 (output: `verify_out.txt`).
-  - `verify_korobov.py`: the Korobov-conditional exponent 75 (output: `verify_korobov_out.txt`).
+  - `verify_korobov.py`: the Korobov-conditional exponent 75, now superseded by 72 (output: `verify_korobov_out.txt`). The finite-window certificate for 72, `anc/verify_korfree.py`, uses only the Python standard library and lives in the paper repository.
   - `base_certificate.py`: replays the rational base certificate from the level 1 to 26 block-sum tables (output: `base_out.txt`).
   - `build_tables.py`, `anc/levers/exact-fourier/fourier2.cu`: regenerate the tables on a CUDA GPU.
 - `anc/hybrid/tables/`: `SHA256SUMS`, the generated CUDA source `certified.cu`, the build script and the sweep log `run26.log` (the level-26 pointwise maximum is recorded there).
